@@ -4,7 +4,7 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import xyz.thaumazein.ecomapplication.entities.User;
-import xyz.thaumazein.ecomapplication.service.UserService;
+import xyz.thaumazein.ecomapplication.services.UserService;
 
 import java.util.List;
 
